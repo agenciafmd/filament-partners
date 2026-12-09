@@ -46,19 +46,9 @@ php artisan db:seed --class="Agenciafmd\Partners\Database\Seeders\PartnerSeeder"
 
 ## Ativando no painel
 
-Adicione o plugin na config do admix `config/filament-admix.php`:
+O pacote inclui o plugin `PartnersPlugin`. Ele é registrado no painel automaticamente ao instalar o pacote, pelo `extra.laravel.filament-admix-plugins` do `composer.json`, então não é preciso adicioná-lo em `config/filament-admix.php`.
 
-```php
-use Agenciafmd\Partners\PartnersPlugin;
-
-return [
-    'plugins' => [
-        PartnersPlugin::class,
-    ],
-];
-```
-
-Após isso, o menu **Parceiros** aparecerá no painel, com as páginas de Listar, Criar e Editar.
+Com o pacote instalado, o menu **Parceiros** aparecerá no painel, com as páginas de Listar, Criar e Editar.
 
 ## Configuração
 

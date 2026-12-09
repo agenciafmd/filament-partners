@@ -25,6 +25,9 @@
         "laravel": {
             "providers": [
                 "Agenciafmd\\Partners\\Providers\\PartnerServiceProvider"
+            ],
+            "filament-admix-plugins": [
+                "Agenciafmd\\Partners\\PartnersPlugin"
             ]
         }
     }
